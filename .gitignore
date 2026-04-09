@@ -1,0 +1,17 @@
+#https://github.com/47984783k-debug/Biblioteca-API.git
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Base de datos
+db/
+*.db
+*.sqlite3
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+
+# Archivos de PyCharm
+.idea/

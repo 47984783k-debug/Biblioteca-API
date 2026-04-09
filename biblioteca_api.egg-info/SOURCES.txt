@@ -1,0 +1,6 @@
+pyproject.toml
+biblioteca_api.egg-info/PKG-INFO
+biblioteca_api.egg-info/SOURCES.txt
+biblioteca_api.egg-info/dependency_links.txt
+biblioteca_api.egg-info/requires.txt
+biblioteca_api.egg-info/top_level.txt
